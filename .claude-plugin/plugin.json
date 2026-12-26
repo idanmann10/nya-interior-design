@@ -1,8 +1,23 @@
 {
   "name": "nya-interior-design",
+  "displayName": "NYA Interior Design",
   "version": "0.10.0",
   "description": "Workflows for interior designers who run projects in NYA: prepare client calls, turn meeting notes into tasks, save products by room, send selections for approval, check pieces before ordering and follow deliveries.",
-  "author": { "name": "NYA", "url": "https://nyainteriors.com" },
+  "author": {
+    "name": "NYA, Inc.",
+    "url": "https://nyainteriors.com"
+  },
   "homepage": "https://nyainteriors.com/connectors",
-  "keywords": ["interior design", "FF&E", "product selections", "client approvals", "procurement"]
+  "keywords": [
+    "interior design",
+    "FF&E",
+    "product selections",
+    "client approvals",
+    "procurement"
+  ],
+  "repository": "https://github.com/idanmann10/nya-interior-design",
+  "documentationUrl": "https://nyainteriors.com/connectors",
+  "privacyPolicyUrl": "https://nyainteriors.com/privacy",
+  "supportUrl": "https://nyainteriors.com/contact",
+  "termsOfServiceUrl": "https://nyainteriors.com/terms"
 }
