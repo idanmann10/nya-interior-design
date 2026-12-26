@@ -10,6 +10,7 @@ description: "Use when an interior designer asks what the client said, whether a
 - If the user names a client, find the project with `list_projects` and `client_name`.
 - Across projects, call `get_studio_followups`. For one project, call `get_project_brief`.
 - Lead with `client_decisions`: declined first with the client's reason, then approved. Then unread questions, then pieces still waiting.
+- An answer with `image_id` is about a shared image, not a product. A declined image means the direction changes: read the reason before choosing more pieces. An approved image can carry a note. If the note asks for a change, treat it as open work.
 - `client_decisions` covers recent answers only. For the full status of a piece, use its recorded approval status.
 
 ## When something is declined

@@ -31,7 +31,7 @@ This link is also the quickest way to add many photos at once.
 
 ## After saving
 
-Say the images are in the project's private Files, then offer one next step. For a concept or render, offer to list the pieces in it and find real ones with `nya-furnish-a-room`. A client can approve products, not images.
+Say the images are in the project's private Files, then offer one next step. For a concept or render, offer to list the pieces in it and find real ones with `nya-furnish-a-room`. If the user wants the client's view on the images first, use `nya-client-presentation`.
 
 ## Use saved photos
 

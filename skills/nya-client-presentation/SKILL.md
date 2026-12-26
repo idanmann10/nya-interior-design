@@ -10,7 +10,7 @@ Give the client a small set of clear decisions, not a folder of files.
 ## 1. Choose one round
 
 - Present one room, or one group of related decisions. Several small rounds get answers faster than one large one.
-- The layout should be agreed before furniture. If it is not, say so. The designer settles the layout with the client outside NYA, because a client link approves products, not plans.
+- The layout should be agreed before furniture. If it is not, say so. The designer settles the layout with the client first, or sends the plan as an image for approval.
 - Show one recommendation for each piece, and two choices at most.
 
 ## 2. Check it is ready
@@ -37,7 +37,18 @@ If the user has already said exactly what to send and knows prices will show, do
 2. Read `link_shows` in the result and confirm it matches what you described. If it does not, say so before the link goes out.
 3. Give the user the link and a short message to copy. NYA does not contact the client.
 
-**Images:** a client can approve products, not images. If an image helps explain the room, pick one to three. Explain that a shared image can be opened by anyone with its address, then use `publish_project_image` after a yes. If there are only images so far, offer `nya-furnish-a-room` so there is something to approve.
+## Images
+
+A client can approve or decline an image too: a render, a plan or a mood image. Use this early, to settle the direction before choosing products.
+
+1. Images must be saved in the project's Files. Save the ones from this chat first.
+2. Pick the few that need an answer, 10 at most. Give each a short caption that says what the client is deciding, such as "Kitchen, option A".
+3. In the same message where you ask for the yes, say that anyone with a shared image's address can open it.
+4. Call `send_images_for_approval`. It returns the same client link as the products.
+
+Approving an image is not approval of the products in it. Send those separately.
+
+To show an image without asking for an answer, use `publish_project_image`.
 
 ## The message to the client
 
