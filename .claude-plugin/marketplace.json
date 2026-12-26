@@ -1,0 +1,8 @@
+{
+  "name": "nya",
+  "owner": { "name": "NYA", "url": "https://nyainteriors.com" },
+  "metadata": { "description": "Skills for interior designers who use NYA." },
+  "plugins": [
+    { "name": "nya-interior-design", "source": "./", "description": "Interior design project workflows for NYA." }
+  ]
+}
