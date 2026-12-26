@@ -33,4 +33,4 @@ They never message a client, place an order, make a payment or approve anything 
 
 [Privacy](https://nyainteriors.com/privacy) · [Terms](https://nyainteriors.com/terms) · [Support](https://nyainteriors.com/contact)
 
-© NYA. You may use these skills with your NYA account.
+© NYA. See [LICENSE](LICENSE).
