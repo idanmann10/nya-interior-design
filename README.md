@@ -2,7 +2,7 @@
 
 These skills teach an AI assistant how interior design projects run in [NYA](https://nyainteriors.com), the project workspace for interior design studios.
 
-They need a connected NYA account. [Connect NYA](https://nyainteriors.com/connectors) to your assistant first; you can create an account as you connect.
+In Claude, they work with the **NYA for Interior Designers** connector, published by NYA, Inc. in the Claude directory. The skills use the tools that connector provides and add no server, script or hook of their own. You need a NYA account.
 
 | Ask for | Skill |
 | --- | --- |
@@ -19,13 +19,6 @@ They need a connected NYA account. [Connect NYA](https://nyainteriors.com/connec
 | A check before you order a piece | `nya-pre-order-check` |
 | Orders and deliveries | `nya-orders-and-deliveries` |
 | What needs attention this week | `nya-studio-check-in` |
-
-## Install in Claude Code
-
-```
-/plugin marketplace add idanmann10/nya-interior-design
-/plugin install nya-interior-design@nya
-```
 
 ## What the skills do not do
 
